@@ -8,11 +8,11 @@ img_h: 360
 img_alt: Fulbbo — Soccer Social Platform
 featured: true
 live: https://fulbbo.com
-role: Lead Engineer
+role: Co-founder & Lead Engineer
 description: |
-  Social platform connecting soccer players with nearby fields: booking, payments, match coordination and AI-powered search. Live in production.
+  Social platform connecting soccer players with nearby fields: booking, payments, match coordination and AI-powered search. Shipped to production, paused 2026.
 highlights:
-  - Designed a geographic cache over Google Places API (PostgreSQL + 5 km grid), reducing API costs by ~90% in high-traffic zones.
+  - Designed a geographic cache over Google Places API (PostgreSQL + 5 km grid), reducing API costs by ~90% fewer Places API calls for repeated searches in the same area.
   - Built an AI search layer (GPT-4o mini, function calling, Zod) that turns ambiguous queries into validated filters, cached in Redis.
   - Built a WhatsApp booking chatbot with LLM tool calling that maps free text to allow-listed actions.
   - Fixed a MercadoPago webhook race condition that double-processed payments, using idempotency keys and retry logic.
@@ -45,7 +45,7 @@ Node.js backend, database architecture, and CI/CD infrastructure.
 
 ### Technical Highlights
 
-- **Geographic cache over Google Places API** — Designed a PostgreSQL-backed cache using a 5km grid system, reducing external API calls by ~90% in high-traffic zones.
+- **Geographic cache over Google Places API** — Designed a PostgreSQL-backed cache using a 5km grid system, reducing external API calls by ~90% fewer Places API calls for repeated searches in the same area.
 
 - **Real-time chat system** — Built a live coordination layer between players, handling concurrent interactions and real-time updates.
 

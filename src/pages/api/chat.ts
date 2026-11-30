@@ -37,7 +37,7 @@ Senior Full-Stack Engineer with 5+ years of experience designing and building sc
   Stack: TypeScript, React, Next.js, NestJS, PostgreSQL, MySQL, Jest
 
 - Lead Engineer @ Fulbbo (Aug 2025 – Present)
-  SaaS platform connecting soccer players with nearby fields — real-time booking, match coordination and team management. Live in production; I own every architecture decision.
+  SaaS platform connecting soccer players with nearby fields — real-time booking, match coordination and team management. Shipped to production, paused 2026; I own every architecture decision.
   - Cut Google Places API costs ~90% with a PostgreSQL geographic cache, keeping responses under 100ms
   - Enforced multi-tenant isolation with Postgres row-level security
   - Built AI search that turns natural-language queries into validated filters (GPT-4o mini, function calling, Zod)
@@ -60,8 +60,8 @@ Senior Full-Stack Engineer with 5+ years of experience designing and building sc
 - Architecture: Clean Architecture, DDD, Vertical Slice, SOLID
 
 ### Notable Projects
-- Fulbbo — Social platform connecting soccer players with nearby fields: booking, payments, match coordination and AI-powered search. Live in production.
-  - Geographic cache over Google Places API (PostgreSQL + 5 km grid), reducing API costs by ~90% in high-traffic zones.
+- Fulbbo — Social platform connecting soccer players with nearby fields: booking, payments, match coordination and AI-powered search. Shipped to production, paused 2026.
+  - Geographic cache over Google Places API (PostgreSQL + 5 km grid), reducing API costs by ~90% fewer Places API calls for repeated searches in the same area.
   - AI search layer (GPT-4o mini, function calling, Zod) that turns ambiguous queries into validated filters, cached in Redis.
   - WhatsApp booking chatbot with LLM tool calling that maps free text to allow-listed actions.
   - Fixed a MercadoPago webhook race condition that double-processed payments, using idempotency keys and retry logic.

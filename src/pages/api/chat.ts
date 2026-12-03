@@ -30,9 +30,9 @@ Senior Full-Stack Engineer with ${getYearsOfExperience()}+ years of experience d
   - Mentor junior developers through pairing and architecture guidance
   Stack: TypeScript, React, Next.js, NestJS, PostgreSQL, Docker, Jest
 
-- Full-Stack Engineer @ Zoada Dev Studio (Dec 2022 – Jan 2025)
+- Full-Stack Engineer @ Freelance (Dec 2022 – Jan 2025)
   Built and shipped full-stack applications for clients in media, e-commerce, education and startups, owning delivery from DB modeling to production.
-  - Chose Vertical Slice Architecture over the studio's default Clean Architecture for a platform serving 100,000+ users
+  - Applied Vertical Slice Architecture on a client platform serving 100,000+ users
   - Reduced server-side response times by 40% through NestJS query optimization
   - Integrated payment gateways and third-party APIs under real production load
   Stack: TypeScript, React, Next.js, NestJS, PostgreSQL, MySQL, Jest
@@ -116,7 +116,7 @@ function buildScopeGuardPayload(spanish: boolean): {
         "Solo puedo responder preguntas sobre Santiago: su experiencia, skills, stack, proyectos, educación y disponibilidad laboral.",
       suggestions: [
         "¿Cuál es el stack principal de Santiago?",
-        "¿Qué impacto tuvo su trabajo en Zoada Dev Studio?",
+        "¿Qué impacto tuvo su trabajo como freelance?",
         "Cuéntame sobre Fulbbo y su rol allí",
       ],
     };
@@ -127,7 +127,7 @@ function buildScopeGuardPayload(spanish: boolean): {
       "I can only answer questions about Santiago: his experience, skills, tech stack, projects, education, and work availability.",
     suggestions: [
       "What is Santiago's main tech stack?",
-      "What impact did he have at Zoada Dev Studio?",
+      "What impact did he have as a freelancer?",
       "Tell me about Fulbbo and his role there",
     ],
   };

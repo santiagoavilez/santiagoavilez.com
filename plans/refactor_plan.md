@@ -452,7 +452,7 @@ Timeline vertical simple con 3 items. Cada item tiene: rol, empresa/proyecto, pe
 const experience = [
   {
     role: "Full Stack Developer",
-    company: "Zoada Dev Studio",
+    company: "Freelance",
     period: "Feb 2025 – Present",
     description:
       "Architected citizen-facing digital platforms (React + NestJS + PostgreSQL) serving 12,000+ users/year, replacing manual government processes with online services. Led performance refactor reducing load times by 30% and boosting form completion by 15%.",
@@ -477,11 +477,11 @@ const experience = [
 ];
 ```
 
-⚠️ Nota de orden: los items van de más reciente a más antiguo (Zoada dev studio → Eximo → Fulbbo). Fulbbo va último porque es un proyecto personal/side, no un empleo — pero tiene URL así que mantiene visibilidad.
+⚠️ Nota de orden: los items van de más reciente a más antiguo (Freelance → Eximo → Fulbbo). Fulbbo va último porque es un proyecto personal/side, no un empleo — pero tiene URL así que mantiene visibilidad.
 
 Render esperado por item:
 ● Full Stack Developer
-Zoada Dev Studio · Feb 2025 – Present
+Freelance · Feb 2025 – Present
 Architected citizen-facing digital platforms serving 12,000+ users/year...
 
 ● Full Stack Developer
@@ -493,7 +493,7 @@ Fulbbo · 2023 – Present
 Designed and built a full-stack soccer social platform...
 [fulbbo.vercel.app ↗]
 La línea vertical que conecta los puntos (●) es el único elemento decorativo — mantenerla sutil, del color del tema existente.
-Si el item tiene URL, mostrar el link al final. Si no tiene URL (Zoada, Eximo), mostrar solo texto plano sin link.
+Si el item tiene URL, mostrar el link al final. Si no tiene URL (Freelance, Eximo), mostrar solo texto plano sin link.
 
 ---
 

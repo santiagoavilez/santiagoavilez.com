@@ -28,7 +28,7 @@ const ALLOWED = [
 
   // Experience and roles
   /\b(experiencia|experience|trabajo|work|career|rol|role|seniority|años|years|impacto|impact)\b/,
-  /\b(zoada|fulbbo|lead\s+engineer|full\s+stack)\b/,
+  /\bb(freelance|freelancer|fulbbo|lead\s+engineer|full\s+stack)\b/,
 
   // Skills / stack
   /\b(skill|skills|habilidades|stack|tech\s+stack|tecnologias|tecnología|tools|herramientas)\b/,

@@ -47,7 +47,6 @@ Senior Full-Stack Engineer with ${getYearsOfExperience()}+ years of experience d
   URL: fulbbo.com
 
 ### Education
-- Systems & Computer Engineering — Universidad de los Andes (2023 – Present, ongoing)
 - Associate Degree in Web Development — National University of Comahue (2019 – 2022)
 
 ### Tech Stack

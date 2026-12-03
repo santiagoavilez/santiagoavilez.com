@@ -2,8 +2,9 @@
 import { Image } from "astro:assets";
 import { CardDescription, CardTitle } from "@components/ui/card";
 import { ArrowUpRight } from "lucide-react";
+import { getYearsOfExperience } from "@lib/experience";
 
-const yearsOfExperience = Math.floor((Date.now() - new Date(2020, 11, 1).getTime()) / (365.25 * 24 * 60 * 60 * 1000));
+const yearsOfExperience = getYearsOfExperience();
 
 interface Props {
   title: string;

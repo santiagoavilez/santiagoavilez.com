@@ -1,7 +1,6 @@
-export const FEATURED_ORDER = ['fulbbo'];
+export const FEATURED_ORDER = ['tengo-lugar', 'repo-rag-mcp', 'fulbbo'];
 
 export const OTHER_WORK_ORDER = [
-  'repo-rag-mcp',
   'booking-platform',
   'solucionado',
   'melina-batalla',

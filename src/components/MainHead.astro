@@ -1,12 +1,13 @@
 ---
 import "../styles/global.css";
+import { getYearsOfExperience } from "@lib/experience";
 
 interface Props {
 	title?: string | undefined;
 	description?: string | undefined;
 }
 
-const yearsOfExperience = Math.floor((Date.now() - new Date(2020, 11, 1).getTime()) / (365.25 * 24 * 60 * 60 * 1000));
+const yearsOfExperience = getYearsOfExperience();
 
 const {
 	title = "Santiago Avilez | Senior Full-Stack Engineer",

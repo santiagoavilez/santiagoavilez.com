@@ -1,8 +1,9 @@
 ---
 import portrait from "../../../assets/hero/profile_picture.jpg";
 import { Image } from "astro:assets";
+import { getYearsOfExperience } from "@lib/experience";
 
-const yearsOfExperience = Math.floor((Date.now() - new Date(2020, 11, 1).getTime()) / (365.25 * 24 * 60 * 60 * 1000));
+const yearsOfExperience = getYearsOfExperience();
 ---
 
 <div

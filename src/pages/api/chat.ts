@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { evaluateScope } from "@lib/chatScope";
+import { getYearsOfExperience } from "@lib/experience";
 import { getFreeModels } from "@lib/freeModels";
 
 export const prerender = false;
@@ -19,7 +20,7 @@ Email: santiagoavilezdev@gmail.com
 GitHub: github.com/santiagoavilez
 
 ### Summary
-Senior Full-Stack Engineer with 5+ years of experience designing and building scalable web products end-to-end — from architecture decisions and trade-offs to production. Builds platforms that serve 100,000+ users, ships production AI features, and mentors developers along the way. Core stack: TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, AI (LLMs, RAG, MCP).
+Senior Full-Stack Engineer with ${getYearsOfExperience()}+ years of experience designing and building scalable web products end-to-end — from architecture decisions and trade-offs to production. Builds platforms that serve 100,000+ users, ships production AI features, and mentors developers along the way. Core stack: TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, AI (LLMs, RAG, MCP).
 
 ### Experience
 - Full-Stack Engineer @ City of Neuquén — Digital Modernization Office (Feb 2025 – Present)
@@ -29,7 +30,7 @@ Senior Full-Stack Engineer with 5+ years of experience designing and building sc
   - Mentor junior developers through pairing and architecture guidance
   Stack: TypeScript, React, Next.js, NestJS, PostgreSQL, Docker, Jest
 
-- Full-Stack Engineer @ Zoada Dev Studio (Dec 2020 – Jan 2025)
+- Full-Stack Engineer @ Zoada Dev Studio (Dec 2022 – Jan 2025)
   Built and shipped full-stack applications for clients in media, e-commerce, education and startups, owning delivery from DB modeling to production.
   - Chose Vertical Slice Architecture over the studio's default Clean Architecture for a platform serving 100,000+ users
   - Reduced server-side response times by 40% through NestJS query optimization
@@ -60,6 +61,7 @@ Senior Full-Stack Engineer with 5+ years of experience designing and building sc
 - Architecture: Clean Architecture, DDD, Vertical Slice, SOLID
 
 ### Notable Projects
+- Tengo Lugar — Appointment scheduling for independent professionals and service businesses. Clients book through a shared link, and the site advertises mobile schedule management and WhatsApp reminders. Website: https://tengolugar.com
 - Fulbbo — Social platform connecting soccer players with nearby fields: booking, payments, match coordination and AI-powered search. Shipped to production, paused 2026.
   - Geographic cache over Google Places API (PostgreSQL + 5 km grid), reducing API costs by ~90% fewer Places API calls for repeated searches in the same area.
   - AI search layer (GPT-4o mini, function calling, Zod) that turns ambiguous queries into validated filters, cached in Redis.
